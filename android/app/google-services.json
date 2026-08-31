@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "696791399346",
+    "project_id": "sea-trip-app",
+    "storage_bucket": "sea-trip-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696791399346:android:9c29d60db9db4344e702ab",
+        "android_client_info": {
+          "package_name": "com.example.sea_trip_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "696791399346-nhlt62pbiupap6lj4a5uf39irmkl9hr2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sea_trip_app",
+            "certificate_hash": "586589556f170df0cc013c8f8c2d63e76bad9e88"
+          }
+        },
+        {
+          "client_id": "696791399346-e81irf6imsnbse46t6mu43vf7i8tgbkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyviP0_TARPQCd4PE3ydSsYCCKq03FFv0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "696791399346-e81irf6imsnbse46t6mu43vf7i8tgbkd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "696791399346-s7llcddnajug1jithco3b7841vdholv0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.seaTripApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

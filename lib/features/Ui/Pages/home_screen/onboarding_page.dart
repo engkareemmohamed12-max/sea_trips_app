@@ -92,7 +92,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                       onPressed: () {
                         Navigator.pushReplacementNamed(
                           context,
-                          AppRoute.homeRoute,
+                          AppRoute.loginRoute,
                         );
                       },
                       child: Text(
@@ -195,7 +195,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                         if (currentPage == pages.length - 1) {
                           Navigator.pushReplacementNamed(
                             context,
-                            AppRoute.homeRoute,
+                            AppRoute.loginRoute,
                           );
                         } else {
                           _pageController.nextPage(
