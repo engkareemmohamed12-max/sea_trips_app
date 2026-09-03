@@ -1,17 +1,272 @@
-# sea_trip_app
+# 🌊 Sea Trip — Flutter Travel Application
 
-A new Flutter project.
+![Flutter](https://img.shields.io/badge/Flutter-3.x-blue)
+![Dart](https://img.shields.io/badge/Dart-3.x-blue)
+![Architecture](https://img.shields.io/badge/Architecture-Clean%20Architecture-success)
+![Cubit](https://img.shields.io/badge/State%20Management-Cubit-blue)
+![Firebase](https://img.shields.io/badge/Backend-Firebase-orange)
 
-## Getting Started
+A modern Flutter travel application built using **Clean Architecture**, **Cubit (BLoC)**, and **Firebase**.
 
-This project is a starting point for a Flutter application.
+The project currently focuses on building a scalable authentication system with **Firebase Authentication**, including Email & Password authentication and Google Sign-In.
 
-A few resources to get you started if this is your first Flutter project:
+The application follows clean code principles, separation of concerns, dependency injection, and a structured architecture that allows the project to scale easily as new travel features are added.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📱 Current Features
+
+* 🔐 User Login
+* 📝 User Registration
+* 📧 Email & Password Authentication
+* 🔑 Google Sign-In
+* 🔥 Firebase Authentication
+* ⚡ Loading & Error Handling
+* 🧠 Cubit State Management
+* 🏗 Clean Architecture
+* 💉 Dependency Injection
+* 📱 Responsive UI
+* 🎨 Clean & Modern UI
+
+---
+
+## 🚧 Upcoming Features
+
+The application is currently under development. Upcoming features include:
+
+* 🏖 Explore Sea Destinations
+* 🔍 Search Trips
+* 📅 Trip Booking
+* 🧳 My Bookings
+* ❤️ Favorite Trips
+* 👤 User Profile
+* 🌍 Explore Different Destinations
+
+---
+
+## 📸 Screenshots
+
+### Onboarding
+
+> Screenshots will be added soon.
+
+### Authentication
+
+> Screenshots will be added soon.
+
+---
+
+## 🏗️ Project Structure
+
+```text
+lib/
+│
+├── core/
+│   ├── di/
+│   ├── exceptions/
+│   ├── utils/
+│   └── widgets/
+│
+├── data/
+│   ├── data_sources/
+│   ├── models/
+│   └── repositories/
+│
+├── domain/
+│   ├── entities/
+│   ├── repositories/
+│   └── use_cases/
+│
+├── features/
+│   ├── auth/
+│   │   ├── login/
+│   │   ├── register/
+│   │   ├── forgot_password/
+│   │   └── google_login/
+│   │
+│   └── Ui/
+│       └── Pages/
+│
+├── firebase_options.dart
+│
+└── main.dart
+```
+
+---
+
+## 🧠 Architecture
+
+The application follows **Clean Architecture** principles.
+
+```text
+Presentation Layer
+        │
+        ▼
+Cubit (State Management)
+        │
+        ▼
+Domain Layer
+│
+├── Entities
+├── Repository Contracts
+└── Use Cases
+        │
+        ▼
+Data Layer
+│
+├── Repository Implementations
+├── Remote Data Sources
+└── Models
+        │
+        ▼
+Firebase
+│
+├── Firebase Authentication
+└── Google Sign-In
+```
+
+---
+
+## 🏛️ Authentication Flow
+
+The authentication system is built using Clean Architecture.
+
+```text
+UI
+ │
+ ▼
+Cubit
+ │
+ ▼
+Use Case
+ │
+ ▼
+Repository Contract
+ │
+ ▼
+Repository Implementation
+ │
+ ▼
+Remote Data Source
+ │
+ ▼
+Firebase Authentication
+```
+
+This structure helps separate business logic from the UI and makes the application easier to maintain, test, and scale.
+
+---
+
+## 🛠️ Tech Stack
+
+* Flutter
+* Dart
+* Firebase Authentication
+* Google Sign-In
+* Cubit (flutter_bloc)
+* Clean Architecture
+* GetIt
+* Injectable
+* Firebase Core
+* Flutter ScreenUtil
+
+---
+
+## 📦 Main Packages
+
+| Package            | Purpose                 |
+| ------------------ | ----------------------- |
+| flutter_bloc       | State Management        |
+| firebase_core      | Firebase Initialization |
+| firebase_auth      | User Authentication     |
+| google_sign_in     | Google Authentication   |
+| get_it             | Dependency Injection    |
+| injectable         | Dependency Injection    |
+| flutter_screenutil | Responsive UI           |
+
+---
+
+## 🔐 Authentication Features
+
+### Email & Password
+
+Users can:
+
+* Create a new account.
+* Login using Email and Password.
+* Authenticate securely using Firebase Authentication.
+* Handle loading and error states.
+
+### Google Sign-In
+
+Users can authenticate using their Google account through:
+
+* Google Sign-In.
+* Firebase Authentication.
+* Secure credential authentication.
+
+---
+
+## 🚀 Getting Started
+
+### Clone Repository
+
+```bash
+git clone https://github.com/engkareemmohamed12-max/sea_trip_app.git
+```
+
+### Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### Firebase Setup
+
+Connect the project with your Firebase project and add the required Firebase configuration files.
+
+### Run the Application
+
+```bash
+flutter run
+```
+
+---
+
+## 💼 Skills Demonstrated
+
+* Clean Architecture
+* Cubit State Management
+* Firebase Authentication
+* Google Sign-In
+* Repository Pattern
+* Use Case Pattern
+* Dependency Injection
+* GetIt & Injectable
+* Error Handling
+* Authentication Flow
+* Responsive UI Development
+* Clean Code Principles
+* SOLID Principles
+* Scalable Flutter Development
+
+---
+
+## 🚧 Project Status
+
+**Currently Under Development** 🚀
+
+The authentication system is implemented, and more travel and booking features will be added in future updates.
+
+---
+
+## 👨‍💻 Developer
+
+**Karim Mohamed**
+
+Flutter Developer
+
+### Connect with Me
+
+* LinkedIn: https://www.linkedin.com/in/kareem-mohamed-flutter/
+* GitHub: https://github.com/engkareemmohamed12-max
