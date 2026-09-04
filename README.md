@@ -48,11 +48,24 @@ The application is currently under development. Upcoming features include:
 
 ### Onboarding
 
-> Screenshots will be added soon.
+
+<img width="300"  alt="Screenshot_20260903_225231_com_example_sea_trip_app_MainActivity" src="https://github.com/user-attachments/assets/ccb6c3a7-6085-46c4-9e9c-04f909c3b72e" />
+
+<img width="300"  alt="Screenshot_20260903_225237_com_example_sea_trip_app_MainActivity" src="https://github.com/user-attachments/assets/12247807-a007-4594-a8c1-7c1fcb577a0e" />
+
+<img width="300"  alt="Screenshot_20260903_225242_com_example_sea_trip_app_MainActivity" src="https://github.com/user-attachments/assets/f7751e1f-a1bf-4553-8ebc-005185e9d225" />
+
+
+
 
 ### Authentication
 
-> Screenshots will be added soon.
+
+<img width="300"  alt="Screenshot_20260903_225252_com_example_sea_trip_app_MainActivity" src="https://github.com/user-attachments/assets/bab4c023-d9b2-443d-ba0a-e1a15577be72" />
+
+<img width="300"  alt="Screenshot_20260903_225258_com_example_sea_trip_app_MainActivity" src="https://github.com/user-attachments/assets/4f5c065c-aa1b-41f1-afa0-9a88d292df8a" />
+
+
 
 ---
 
